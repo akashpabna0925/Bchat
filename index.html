@@ -1,43 +1,14 @@
-​<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="bn">
 <head>
-<meta charset="UTF-8">
-<title>Bchat App</title>
-<style>
-  #chat-box {
-  width: 100%;
-  max-width: 600px;
-  margin: 0 auto;
-  border: 1px solid #ddd;
-  padding: 15px;
-  border-radius: 8px;
-}
-
-input[type="text"] {
-  width: 70%;
-  padding: 5px;
-}
-
-button {
-  padding: 5px 10px;
-}
-​</style>
-<script>
-function sendMessage() {
-var input = document.getElementById('message-input');
-var box = document.getElementById('chat-box');
-if (input.value.trim() !== "") {
-box.innerHTML += '<div>' + input.value + '</div>';
-input.value = '';
-box.scrollTop = box.scrollHeight;
-}
-}
-</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bchat App</title>
+  <link rel="manifest" href="manifest.json">
 </head>
-​<body>
-​<h2>চ্যাটের জায়গা</h2>
-<div id="chat-box"></div>
-<input type="text" id="message-input" placeholder="লিখুন...">
-<button onclick="sendMessage()">পাঠান</button>
+<body>
+  <div id="chat-container">
+    div class="message received">স্বাগত! Bchat-এ আপনাকে স্বাগতম।</div>
+  </div>
 </body>
 </html>
