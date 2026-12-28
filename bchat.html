@@ -1,0 +1,30 @@
+​<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<title>Bchat App</title>
+<style>
+body font-family: sans-serif; margin: 20px;
+#chat-box border: 1px solid #ccc; padding: 10px; height: 300px; overflow-y: scroll; margin-bottom: 10px;
+input[type="text"] width: 70%; padding: 5px;
+button padding: 5px 10px;
+​</style>
+<script>
+function sendMessage() {
+var input = document.getElementById('message-input');
+var box = document.getElementById('chat-box');
+if (input.value.trim() !== "") {
+box.innerHTML += '<div>' + input.value + '</div>';
+input.value = '';
+box.scrollTop = box.scrollHeight;
+}
+}
+</script>
+</head>
+​<body>
+​<h2>চ্যাটের জায়গা</h2>
+<div id="chat-box"></div>
+<input type="text" id="message-input" placeholder="লিখুন...">
+<button onclick="sendMessage()">পাঠান</button>
+</body>
+</html>
